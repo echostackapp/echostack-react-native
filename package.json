@@ -1,0 +1,30 @@
+{
+  "name": "echostack-react-native",
+  "version": "1.0.0",
+  "description": "EchoStack mobile attribution SDK for React Native",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "react-native": "src/index.ts",
+  "files": [
+    "src",
+    "ios",
+    "android",
+    "echostack-react-native.podspec"
+  ],
+  "scripts": {
+    "typescript": "tsc --noEmit",
+    "lint": "eslint src/"
+  },
+  "keywords": ["react-native", "attribution", "echostack", "mobile", "analytics"],
+  "repository": "https://github.com/echostack/echostack-react-native",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": ">=0.72.0"
+  },
+  "devDependencies": {
+    "@types/react": "*",
+    "@types/react-native": "*",
+    "typescript": "^5.0.0"
+  }
+}
